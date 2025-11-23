@@ -2,8 +2,6 @@
 
 Task Manager is a simple web-based application for managing your tasks and to-do lists. It allows you to create, edit, mark as completed, and delete tasks. You can also set due dates and times for your tasks to keep track of your schedule.
 
-![Task Manager Screenshot](https://i.ibb.co/82TF1pw/Screenshot-2023-09-12-11-18-57-PM.png)
-
 ## Features
 
 - Create and manage tasks
